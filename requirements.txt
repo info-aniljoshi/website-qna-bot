@@ -1,0 +1,7 @@
+langchain
+langchain-community
+langchain-google-genai
+dotenv
+beautifulsoup4
+streamlit
+langchain-text-splitters
